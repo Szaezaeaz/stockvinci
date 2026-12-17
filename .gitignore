@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Archive du skill (régénérée depuis docs/skill-stock-vinci-powerapps)
+docs/*.zip
