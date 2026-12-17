@@ -27,10 +27,17 @@ Les détails sont dans `references/`. **N'ouvrir que les fichiers utiles** à la
 | `references/08-securite-et-tablette.md` | Sécurité de la version web, confort tablette, ce qui disparaît avec Power Apps | 3.10, 3.11 |
 | `references/09-power-platform.md` | **Listes SharePoint proposées**, organisation de l'appli, flux, licences, délégation, accès simultanés, ordre de construction | 6, 7 |
 | `references/10-migration-des-donnees.md` | Forme des données actuelles (JSON) et migration | 5 |
+| `references/11-liste-des-ecrans.md` | **Liste des 15 écrans** et ce que fait chacun, avec le nom de la capture | — |
+
+Captures d'écran (données fictives, format tablette) : dans `captures/`. N'ouvrir une image que pour voir la mise en page d'un écran précis.
+
+**Code source de la version web** : dépôt GitHub privé `yaniscones/stockvinci` (React).
+- Fichiers clés : `src/hooks/useInventory.js` (toutes les règles de stock), `src/components/*` (écrans), `src/utils/models.js` (modèles), `src/config/*` (articles, seuils, commentaires types).
+- La version en ligne (https://stockvinci.vercel.app) demande un compte et un appareil approuvé : elle n'est pas consultable par Claude.
 
 Exemples :
 - « crée les listes SharePoint » → 09, puis 02 ;
-- « fais l'écran Attribution » → 06, puis 04 et 03 au besoin ;
+- « fais l'écran Attribution » → 11 (pour la mise en page), 06, puis 04 et 03 au besoin ;
 - « le flux d'alerte stock faible » → 09 et 02 (seuils).
 
 ## L'essentiel en bref
